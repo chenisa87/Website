@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的專屬一頁式網站</title>
+    <style>
+        /* 網頁基本設定，清除預設邊界 */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a; /* 設定深色背景，讓圖片更突出，你可以改成 #ffffff 變白色 */
+            display: flex;
+            justify-content: center; /* 讓圖片在畫面上水平置中 */
+        }
+
+        /* 廣告圖片的容器 */
+        .ad-container {
+            width: 100%;
+            max-width: 800px; /* 限制最大寬度為你圖片的原始寬度 */
+            background-color: white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5); /* 加上一點陰影增加立體感 */
+        }
+
+        /* 圖片設定為自適應縮放 */
+        .ad-image {
+            display: block;
+            width: 100%; /* 在手機上會自動縮小 */
+            height: auto; /* 保持原圖比例 */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="ad-container">
+        <img src="ad.png" alt="一頁式廣告" class="ad-image">
+    </div>
+
+</body>
+</html>
